@@ -11,4 +11,3 @@ dothis()
 
 function dothis(){
 console.log("no");
-}
